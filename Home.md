@@ -2,7 +2,7 @@ Universidade Federal de Alagoas
 
 Instituto de Computação
 
-Alunos: Caio Nunes, Felipe Crispim, Marlon Lima, Yves Bastos
+Alunos: Felipe Crispim, Marlon Lima, Yves Bastos
 
 # Overview - User Module
 
